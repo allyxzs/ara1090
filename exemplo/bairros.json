@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Centro",
+    "water": 99.2,
+    "sewage": 96.5,
+    "losses": 18.0,
+    "alerts": 0
+  },
+  {
+    "name": "Jardim Aurora",
+    "water": 97.8,
+    "sewage": 88.1,
+    "losses": 24.5,
+    "alerts": 1
+  },
+  {
+    "name": "Vila Esperança",
+    "water": 91.4,
+    "sewage": 64.2,
+    "losses": 38.7,
+    "alerts": 3
+  },
+  {
+    "name": "Parque Industrial",
+    "water": 98.6,
+    "sewage": 92.0,
+    "losses": 21.3,
+    "alerts": 0
+  },
+  {
+    "name": "Alto da Serra",
+    "water": 94.0,
+    "sewage": 71.8,
+    "losses": 29.9,
+    "alerts": 2
+  },
+  {
+    "name": "Ribeirão",
+    "water": 89.7,
+    "sewage": 58.4,
+    "losses": 42.1,
+    "alerts": 4
+  }
+]
