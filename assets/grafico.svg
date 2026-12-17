@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="sans-serif">
+<rect width="900" height="460" fill="#070b16"/>
+<text x="40" y="48" font-size="24" font-weight="bold" fill="#eef2ff">ARA 1090 · Sanitation Monitor</text>
+<text x="40" y="76" font-size="14" fill="#9aa7c7">Composite index (0-100) by neighborhood — demo data</text>
+<text x="40" y="126" font-size="15" fill="#eef2ff">Centro</text>
+<rect x="250" y="110" width="520" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="250" y="110" width="492.3" height="22" rx="11" fill="#3ddc84"/>
+<text x="786" y="126" font-size="15" font-weight="bold" fill="#3ddc84">95</text>
+<text x="40" y="180" font-size="15" fill="#eef2ff">Jardim Aurora</text>
+<rect x="250" y="164" width="520" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="250" y="164" width="465.2" height="22" rx="11" fill="#3ddc84"/>
+<text x="786" y="180" font-size="15" font-weight="bold" fill="#3ddc84">89</text>
+<text x="40" y="234" font-size="15" fill="#eef2ff">Vila Esperança</text>
+<rect x="250" y="218" width="520" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="250" y="218" width="387.4" height="22" rx="11" fill="#ffb35c"/>
+<text x="786" y="234" font-size="15" font-weight="bold" fill="#ffb35c">74</text>
+<text x="40" y="288" font-size="15" fill="#eef2ff">Parque Industrial</text>
+<rect x="250" y="272" width="520" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="250" y="272" width="478.3" height="22" rx="11" fill="#3ddc84"/>
+<text x="786" y="288" font-size="15" font-weight="bold" fill="#3ddc84">92</text>
+<text x="40" y="342" font-size="15" fill="#eef2ff">Alto da Serra</text>
+<rect x="250" y="326" width="520" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="250" y="326" width="417.8" height="22" rx="11" fill="#3ddc84"/>
+<text x="786" y="342" font-size="15" font-weight="bold" fill="#3ddc84">80</text>
+<text x="40" y="396" font-size="15" fill="#eef2ff">Ribeirão</text>
+<rect x="250" y="380" width="520" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="250" y="380" width="368.3" height="22" rx="11" fill="#ffb35c"/>
+<text x="786" y="396" font-size="15" font-weight="bold" fill="#ffb35c">71</text>
+</svg>
